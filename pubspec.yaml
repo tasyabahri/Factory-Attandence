@@ -1,0 +1,54 @@
+name: factory_attendance
+description: "Aplikasi absensi karyawan pabrik berbasis Firebase dengan Clean Architecture."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Firebase ────────────────────────────────────────────────────────────────
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+
+  # ── State Management ────────────────────────────────────────────────────────
+  flutter_riverpod: ^2.6.1
+
+  # ── Functional Programming (Either / Option) ────────────────────────────────
+  dartz: ^0.10.1
+
+  # ── Value Equality ──────────────────────────────────────────────────────────
+  equatable: ^2.0.7
+
+  # ── Internationalisation ────────────────────────────────────────────────────
+  intl: ^0.19.0
+
+  # ── Shared Preferences (local cache) ───────────────────────────────────────
+  shared_preferences: ^2.3.3
+
+  # ── Location ────────────────────────────────────────────────────────────────
+  geolocator: ^13.0.1
+
+  # ── Image Picker (for selfie at check-in) ──────────────────────────────────
+  image_picker: ^1.1.2
+
+  # ── Camera & Face Detection ─────────────────────────────────────────────────
+  camera: ^0.10.5+9
+  google_mlkit_face_detection: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # ── Code generation ─────────────────────────────────────────────────────────
+  build_runner: ^2.4.13
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
